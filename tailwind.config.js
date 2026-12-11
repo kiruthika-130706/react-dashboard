@@ -1,0 +1,5 @@
+export default {
+  content: ["./index.html", "./src/**/*.{js,jsx}"],
+  theme: { extend: { colors: { brand: "#0f4c4a", accent: "#e8a317" } } },
+  plugins: [],
+};
